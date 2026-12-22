@@ -1,6 +1,6 @@
 {
- "version": 37,
- "notes": "Menu plus lisible : fond sombre derrière le texte et bouton Nouveautés plus visible.",
- "file": "jeu-37.html",
- "sha256": "6d8b4ea5ad73c1fcadab1ff0097f7cfc40d9abf66d7c42c9cea1d620398731b0"
+ "version": 38,
+ "notes": "Le ciel ne se déforme plus quand le menu s'ouvre ou se ferme, et les bulles sont toutes centrées en haut.",
+ "file": "jeu-38.html",
+ "sha256": "55cded96454b0227aefbba671ca15e1d357e59359854ed1263527645be6620a8"
 }
