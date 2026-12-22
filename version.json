@@ -1,6 +1,6 @@
 {
- "version": 36,
- "notes": "Bouton Nouveautés dans le menu, et premières mises à jour automatiques.",
- "file": "jeu-36.html",
- "sha256": "f3884bf8334c16493b6ba4984bcb61cd707544fb898a3a1dbf93316c55e8d08a"
+ "version": 37,
+ "notes": "Menu plus lisible : fond sombre derrière le texte et bouton Nouveautés plus visible.",
+ "file": "jeu-37.html",
+ "sha256": "6d8b4ea5ad73c1fcadab1ff0097f7cfc40d9abf66d7c42c9cea1d620398731b0"
 }
