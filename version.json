@@ -1,6 +1,6 @@
 {
- "version": 40,
- "notes": "L'onglet Partie est maintenant le premier dans les Réglages.",
- "file": "jeu-40.html",
- "sha256": "86641af9f7ac84523529e4ea0b4cc79944178aa28c5c4c582e2a0d0440286856"
+ "version": 41,
+ "notes": "Classement commun à tous les joueurs. Choisis un pseudo pour participer.",
+ "file": "jeu-41.html",
+ "sha256": "01227c43c45794114f1fbdb386564bf7524fb8a02f1ac61ea4ac7e7bd0e9c837"
 }
