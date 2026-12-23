@@ -1,6 +1,6 @@
 {
- "version": 39,
- "notes": "21 objets insolites à trouver dans le ciel : débris de fusée, satellites, et des surprises.",
- "file": "jeu-39.html",
- "sha256": "4affb4ffb136c56779e20100e66f49927979bfa1cd1bc28b28ca731804d695d6"
+ "version": 40,
+ "notes": "L'onglet Partie est maintenant le premier dans les Réglages.",
+ "file": "jeu-40.html",
+ "sha256": "86641af9f7ac84523529e4ea0b4cc79944178aa28c5c4c582e2a0d0440286856"
 }
