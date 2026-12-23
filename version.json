@@ -1,6 +1,6 @@
 {
- "version": 38,
- "notes": "Le ciel ne se déforme plus quand le menu s'ouvre ou se ferme, et les bulles sont toutes centrées en haut.",
- "file": "jeu-38.html",
- "sha256": "55cded96454b0227aefbba671ca15e1d357e59359854ed1263527645be6620a8"
+ "version": 39,
+ "notes": "21 objets insolites à trouver dans le ciel : débris de fusée, satellites, et des surprises.",
+ "file": "jeu-39.html",
+ "sha256": "4affb4ffb136c56779e20100e66f49927979bfa1cd1bc28b28ca731804d695d6"
 }
